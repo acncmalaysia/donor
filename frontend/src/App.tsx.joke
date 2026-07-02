@@ -1,0 +1,8 @@
+import React from 'react';
+import JokeGenerator from './pages/JokeGenerator';
+
+function App() {
+  return <JokeGenerator />;
+}
+
+export default App;
